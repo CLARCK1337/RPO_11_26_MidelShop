@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RPO_11_26_MidelShop/RPO_11_26_MidelShop.vcxproj" Id="2cc44336-f769-4f10-adb0-9be8d2a6b375" />
+</Solution>
