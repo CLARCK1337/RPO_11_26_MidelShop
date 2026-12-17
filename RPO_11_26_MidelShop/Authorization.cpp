@@ -38,7 +38,7 @@ bool Login()
 	while (true)
 	{
 		system("cls");
-		std::wcout << L"\n\n\t= Добро пожаловать! =\n\n\t\t-={ PC SHOP }=-\n\t   (Компьютерные комплектующие)\n\n\n";
+		std::wcout << L"\n\n\t= Добро пожаловать! =\n\n\t\t-={ КОМПЬЮТЕРНЫЙ МАГАЗИН }=-\n\t\t(Компьютерные комплектующие)\n\n\n";
 		std::wcout << L"\tВведите логин или \"exit\" для выхода: ";
 		Getline(login);
 
@@ -75,7 +75,7 @@ void SuperAdminMenu()
 	while (true)
 	{
 		system("cls");
-		std::wcout << L"\n\n\t\t-={ PC SHOP }=-  |  " << loginArr[currentId] << L" (SuperAdmin)\n";
+		std::wcout << L"\n\n\t\t-={ КОМПЬЮТЕРНЫЙ МАГАЗИН }=-  |  " << loginArr[currentId] << L" (SuperAdmin)\n";
 		std::wcout << L"\n\t1 - Начать продажу";
 		std::wcout << L"\n\t2 - Показать склад";
 		std::wcout << L"\n\t3 - Пополнить товары";
@@ -144,7 +144,7 @@ void AdminMenu()
 	while (true)
 	{
 		system("cls");
-		std::wcout << L"\n\n\t\t-={ PC SHOP }=-  |  " << loginArr[currentId] << L" (Admin)\n";
+		std::wcout << L"\n\n\t\t-={ КОМПЬЮТЕРНЫЙ МАГАЗИН }=-  |  " << loginArr[currentId] << L" (Admin)\n";
 		std::wcout << L"\n\t1 - Начать продажу";
 		std::wcout << L"\n\t2 - Показать склад";
 		std::wcout << L"\n\t3 - Пополнить товары";
@@ -203,7 +203,7 @@ void UserMenu()
 	while (true)
 	{
 		system("cls");
-		std::wcout << L"\n\n\t\t-={ PC SHOP }=-  |  " << loginArr[currentId] << L" (User)\n";
+		std::wcout << L"\n\n\t\t-={ КОМПЬЮТЕРНЫЙ МАГАЗИН }=-  |  " << loginArr[currentId] << L" (User)\n";
 		std::wcout << L"\n\t1 - Начать продажу";
 		std::wcout << L"\n\t2 - Показать склад";
 		std::wcout << L"\n\t0 - Выйти из аккаунта";
